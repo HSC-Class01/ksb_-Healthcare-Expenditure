@@ -9,7 +9,7 @@
 
 
 
-## 📊 대시보드 바로가기
+##  대시보드 바로가기
 
 [건강보험 진료비 분석 대시보드 열기](https://healthcare-expenditure-dashboard-ksb-kimsubin.vercel.app)
 
